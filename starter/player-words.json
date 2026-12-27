@@ -1,0 +1,14 @@
+{
+ "play": "Play",
+ "pause": "Pause",
+ "ask": "Something to change? Stop the film there and write it down.",
+ "save": "Save note at",
+ "finished": "Finished? Go back to Claude and say \"done\".",
+ "new": "Show the new version",
+ "soft": "This preview is less sharp, so that it moves well on this computer. The final video is sharp.",
+ "nopicture": "The pictures do not start. Tell Claude: \"the player shows no picture\".",
+ "problem": "This picture has a problem. Tell Claude:",
+ "notsaved": "The note was not saved. Tell it to Claude in the chat instead.",
+ "closed": "The preview was closed. Ask Claude to open it again.",
+ "remove": "Remove this note"
+}
